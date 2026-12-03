@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="THEIA Functional Prototype - Screen 2 Obstacle Scan"
+    />
+    <title>THEIA · Screen 2</title>
+  </head>
+  <body>
+    <main class="prototype">
+      <div class="screen-header">
+        <p class="eyebrow">Screen 2 · THEIA Obstacle Scan</p>
+        <div class="nav-links">
+          <a href="./Screen1.html" class="ghost-btn">← Screen 1</a>
+          <a href="./index.html" class="ghost-btn">Home</a>
+        </div>
+      </div>
+
+      <h2>THEIA Obstacle Scan</h2>
+
+      <!-- All 4 Controls from Phase 1 Wireframe -->
+      <div class="audio-controls scan-controls" aria-label="Obstacle scan controls">
+        <button
+          id="haptic-toggle-btn"
+          type="button"
+          class="control-pill haptic-active"
+          aria-pressed="true"
+        >
+          📳 Haptic Pulse: ACTIVE
+        </button>
+
+        <button
+          id="warning-toggle-btn"
+          type="button"
+          class="control-pill active"
+          aria-pressed="true"
+        >
+          🔔 Audio Warning: ON
+        </button>
+
+        <button
+          id="tts-toggle-btn"
+          type="button"
+          class="control-pill active"
+          aria-pressed="true"
+        >
+          🔊 Text-to-Speech: ON
+        </button>
+
+        <div class="rate-group" role="group" aria-label="Adjust Speech Rate">
+          <span class="rate-label">Speech Rate:</span>
+          <button
+            type="button"
+            class="rate-choice active"
+            data-rate="1"
+            aria-pressed="true"
+          >
+            1.0x Normal
+          </button>
+          <button
+            type="button"
+            class="rate-choice"
+            data-rate="1.5"
+            aria-pressed="false"
+          >
+            1.5x Fast
+          </button>
+        </div>
+      </div>
+
+      <!-- Camera View Container -->
+      <div class="camera-section">
+        <div class="camera-label-row">
+          <span class="camera-label">Camera View:</span>
+          <div class="camera-actions">
+            <button id="simulate-hazard-btn" type="button" class="small-action-btn">
+              Simulate Hazard
+            </button>
+            <button id="camera-toggle-btn" type="button" class="ghost-btn">
+              Enable Live Camera
+            </button>
+          </div>
+        </div>
+
+        <div class="camera-viewport">
+          <video id="camera-feed" autoplay playsinline muted hidden></video>
+          <div id="hazard-banner" class="hazard-banner" role="alert">
+            ⚠️ Hazard Detected: Maintenance Cart Ahead
+          </div>
+          <p id="camera-placeholder" class="camera-placeholder">
+            [ Camera Feed Placeholder ]
+          </p>
+        </div>
+      </div>
+
+      <!-- Auditory Output Preview -->
+      <p class="preview-label">[Auditory Output Preview]</p>
+      <div id="hazard-output" class="route-box hazard-output" aria-live="assertive">
+        Caution: Static obstacle 3 feet ahead. Step slightly to the left.
+      </div>
+    </main>
+
+    <script type="module" src="/src/Screen2.js"></script>
+  </body>
+</html>
