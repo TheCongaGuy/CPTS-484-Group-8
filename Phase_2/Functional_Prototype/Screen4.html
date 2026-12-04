@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="THEIA Functional Prototype - Screen 4 Daily Routine & Schedule"
+    />
+    <title>THEIA · Screen 4</title>
+  </head>
+  <body>
+    <main class="prototype">
+      <div class="screen-header">
+        <p class="eyebrow">Screen 4 · Daily Routine &amp; Sync</p>
+        <div class="nav-links">
+          <a href="./Screen3.html" class="ghost-btn">← Screen 3</a>
+          <a href="./index.html" class="ghost-btn">Home</a>
+        </div>
+      </div>
+
+      <h2>Daily Routine &amp; Routes</h2>
+
+      <!-- Controls matching Phase 1 Wireframe -->
+      <div class="audio-controls" aria-label="Text-to-speech controls">
+        <button
+          id="tts-toggle-btn"
+          type="button"
+          class="control-pill active"
+          aria-pressed="true"
+        >
+          🔊 Text-to-Speech: ON
+        </button>
+
+        <div class="rate-group" role="group" aria-label="Adjust Speech Rate">
+          <span class="rate-label">Speech Rate:</span>
+          <button
+            type="button"
+            class="rate-choice active"
+            data-rate="1"
+            aria-pressed="true"
+          >
+            1.0x Normal
+          </button>
+          <button
+            type="button"
+            class="rate-choice"
+            data-rate="1.5"
+            aria-pressed="false"
+          >
+            1.5x Fast
+          </button>
+        </div>
+      </div>
+
+      <!-- Schedule List -->
+      <div class="schedule-list" role="listbox" aria-label="Daily schedule stops">
+        <button
+          type="button"
+          class="schedule-card active"
+          aria-selected="true"
+          data-announcement="It's time to leave for Engineering 204. Safety-first indoor route loaded."
+        >
+          <span class="schedule-title">10:00 AM — Engineering 204</span>
+          <span class="schedule-meta">Next Class • Safety-First Route Active</span>
+        </button>
+
+        <button
+          type="button"
+          class="schedule-card"
+          aria-selected="false"
+          data-announcement="11:30 AM routine selected: Library Study Room. Quiet study route with routine sync enabled."
+        >
+          <span class="schedule-title">11:30 AM — Library Study Room</span>
+          <span class="schedule-meta">Quiet Study • Routine Sync Enabled</span>
+        </button>
+
+        <button
+          type="button"
+          class="schedule-card"
+          aria-selected="false"
+          data-announcement="1:00 PM routine selected: Science Hallway Lab. Multi-floor elevator routing with hazard alerts on."
+        >
+          <span class="schedule-title">1:00 PM — Science Hallway Lab</span>
+          <span class="schedule-meta">Multi-Floor Routing • Hazard Alerts On</span>
+        </button>
+
+        <button
+          type="button"
+          class="schedule-card"
+          aria-selected="false"
+          data-announcement="3:00 PM routine selected: Student Union Center. Final routine stop with caretaker sync active."
+        >
+          <span class="schedule-title">3:00 PM — Student Union Center</span>
+          <span class="schedule-meta">Final Routine Stop • Caretaker Synced</span>
+        </button>
+      </div>
+
+      <!-- Feature Status Toggles -->
+      <div class="sync-features">
+        <button
+          id="proactive-toggle-btn"
+          type="button"
+          class="feature-check active"
+          aria-pressed="true"
+        >
+          ✓ Proactive Time-Based Route Suggestions
+        </button>
+
+        <button
+          id="caretaker-toggle-btn"
+          type="button"
+          class="feature-check active"
+          aria-pressed="true"
+        >
+          ✓ Caretaker-Managed Mapping Sync
+        </button>
+      </div>
+
+      <!-- Auditory Output Preview -->
+      <p class="preview-label">[Auditory Output Preview]</p>
+      <div id="routine-output" class="route-box routine-output" aria-live="polite">
+        It's time to leave for Engineering 204. Safety-first indoor route loaded.
+      </div>
+    </main>
+
+    <script type="module" src="/src/Screen4.js"></script>
+  </body>
+</html>
