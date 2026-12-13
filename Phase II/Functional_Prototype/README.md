@@ -24,7 +24,7 @@ npm --version
 Open a terminal at the repository root, then change to the prototype folder:
 
 ```sh
-cd Phase_2/Functional_Prototype
+cd "Phase II/Functional_Prototype"
 ```
 
 The terminal should now be in the folder containing this README and `package.json`. Install the project's dependencies:
@@ -60,4 +60,4 @@ Open the local URL printed by Vite. Run `npm run build` again after making chang
 ## Troubleshooting
 
 - If `node` or `npm` is not recognized, install Node.js, then close and reopen the terminal and check the versions again.
-- If npm reports that it cannot find `package.json`, change to the `Phase_2/Functional_Prototype` folder before running the npm commands.
+- If npm reports that it cannot find `package.json`, change to the `Phase II/Functional_Prototype` folder before running the npm commands.

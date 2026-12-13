@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="THEIA Functional Prototype - Screen 1 Voice Navigation"
+    />
+    <title>THEIA · Screen 1</title>
+  </head>
+  <body>
+    <main id="screen-content" class="prototype">
+      <div class="screen-header">
+        <p class="eyebrow">Screen 1 · Voice Navigation</p>
+        <a href="./index.html" class="ghost-btn">← Home</a>
+      </div>
+
+      <!-- Accessibility Controls (matches Phase 1 Wireframe) -->
+      <div class="audio-controls" aria-label="Text-to-speech controls">
+        <button
+          id="tts-toggle-btn"
+          type="button"
+          class="control-pill active"
+          aria-pressed="true"
+        >
+          🔊 Text-to-Speech: ON
+        </button>
+
+        <div class="rate-group" role="group" aria-label="Adjust Speech Rate">
+          <span class="rate-label">Speech Rate:</span>
+          <button
+            type="button"
+            class="rate-choice active"
+            data-rate="1"
+            aria-pressed="true"
+          >
+            1.0x Normal
+          </button>
+          <button
+            type="button"
+            class="rate-choice"
+            data-rate="1.5"
+            aria-pressed="false"
+          >
+            1.5x Fast
+          </button>
+        </div>
+      </div>
+
+      <h2>Where would you like to go?</h2>
+      <p class="intro">
+        Tap the microphone button below to speak your destination, or enter a
+        room number manually.
+      </p>
+
+      <div class="voice-controls">
+        <button
+          id="listen-btn"
+          type="button"
+          class="mic-circle"
+          aria-pressed="false"
+        >
+          Listening for Destination...
+        </button>
+
+        <form id="destination-form" class="manual-input">
+          <label for="room-input" class="sr-only">Destination room</label>
+          <input
+            id="room-input"
+            type="text"
+            placeholder="e.g., Room 204 or Main Lobby"
+            required
+          />
+          <button type="submit">Go</button>
+        </form>
+      </div>
+
+      <div id="route-output" class="route-box" aria-live="polite">
+        Ready for destination input.
+      </div>
+    </main>
+
+    <script type="module" src="/src/Screen1.js"></script>
+  </body>
+</html>
